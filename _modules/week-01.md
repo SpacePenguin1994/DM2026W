@@ -49,6 +49,14 @@ Lec 9
 : **图的基本概念(Basic Concepts of Graph)**
   :  \[[slides-zh](https://basics.sjtu.edu.cn/~yangqizhe/pdf/dm2026w/slides/DMLec9-handout.pdf)\]
 
+Lec 10
+: **图的路径(Path of Graph)**
+  :  \[[slides-zh](https://basics.sjtu.edu.cn/~yangqizhe/pdf/dm2026w/slides/DMLec10-handout.pdf)\]
+
+Lec 11
+: **树(Tree)**
+  :  \[[slides-zh](https://basics.sjtu.edu.cn/~yangqizhe/pdf/dm2026w/slides/DMLec11-handout.pdf)\]
+
 
 <!-->
 Lec 0
