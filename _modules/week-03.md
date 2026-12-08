@@ -35,3 +35,6 @@ HW 8
 HW 9
 : **HW**{: .label .label-red }Released:[Homework #9-sol](https://basics.sjtu.edu.cn/~yangqizhe/pdf/dm2026w/homework/DM-homework-9-solution.pdf)  
 
+HW 10
+: **HW**{: .label .label-red }Released:[Homework #10-sol](https://basics.sjtu.edu.cn/~yangqizhe/pdf/dm2026w/homework/DM-homework-10-solution.pdf)  
+
